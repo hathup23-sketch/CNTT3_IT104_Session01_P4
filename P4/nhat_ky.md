@@ -1,0 +1,8 @@
+| đoạn mã(dòng) | quyết định | lý do | bằng chứng |
+| :---: | :---: | :--- | :--- |
+| `<html lang="vi">` (dòng 2) | Giữ | Nội dung tiếng Việt, khai báo đúng ngôn ngữ giúp trình duyệt và công cụ đọc màn hình nhận diện chính xác. | Trình kiểm tra W3C Validator không báo lỗi hay cảnh báo về dòng này. |
+| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` (dòng 5) | Giữ  | Đảm bảo trang hiển thị đúng tỷ lệ, không bị thu nhỏ chữ trên màn hình thiết bị di động (ví dụ 390px). | Kiểm tra bằng F12 (DevTools) chế độ thiết bị 390px hiển thị chữ đúng kích thước chuẩn, dễ đọc. |
+| `<img src="images/doi-tinh-nguyen.png" alt="Đội tình nguyện Nắng Sớm" width="350" height="210">` (dòng 10) | Giữ | Sử dụng đường dẫn ảnh cục bộ tương đối và khai báo đầy đủ `width`, `height`, `alt` giúp tránh giật bố cục (CLS) khi tải trang. | Ảnh hiển thị đúng tỷ lệ, W3C Validator không báo lỗi thiếu thuộc tính. |
+| `<strong>NS-02</strong>` (dòng 11) | Giữ | Mã đợt tuyển là thông tin quan trọng cần nhấn mạnh về mặt ngữ nghĩa thay vì chỉ in đậm thuần túy bằng thẻ `<b>`. | Kiểm tra bằng trình kiểm W3C hợp lệ và đồng nhất ngữ nghĩa HTML5. |
+| `<td colspan="3">...</td>` trong `<tfoot>` (dòng 41) | Sửa | Sai cú pháp chuẩn HTML vì thẻ `<td>` nằm trực tiếp trong `<tfoot>` mà thiếu thẻ hàng `<tr>` bao bọc. Đổi thành `<tr><td colspan="3">...</td></tr>`. | Trình kiểm tra W3C Validator báo lỗi *"Element td not allowed as child of element tfoot"*; sau khi thêm `<tr>` thì hết lỗi. |
+| `<a href="https://example.com/nang-som/phieu-dang-ky" target="_blank" rel="noopener">` (dòng 49) | Giữ | Liên kết mở sang tab mới có kèm thuộc tính `rel="noopener"` giúp tăng cường bảo mật và hiệu năng cho trang. | W3C Validator xác nhận hợp lệ, bấm vào liên kết mở tab mới an toàn. |
